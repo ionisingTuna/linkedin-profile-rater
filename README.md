@@ -23,3 +23,27 @@ npm run preview
 ```
 
 Svelte 5, SvelteKit, TypeScript, plain CSS and Vitest. The production build goes to `build/` and needs only a static web server. There is no API, LinkedIn login or scraping, database, external AI service, analytics, or local storage. Profile data and the before snapshot are held in memory in the tab. Refreshing the page resets them. LinkedIn does not operate or endorse this project.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    Editor[Svelte profile editor and role picker] --> Score[TypeScript scoring rules]
+    Editor --> State[Current text and Before snapshot in memory]
+    State --> Score
+    Score --> Report[Score, suggested edits and Before comparison]
+    State --> Preview[Profile preview]
+```
+
+The scoring code checks clarity, role fit and evidence of impact. Refreshing clears the working state. There is no backend or LinkedIn connection.
+
+## Setup at a glance
+
+```mermaid
+flowchart TD
+    Node[Use Node 22.12 or later on 22.x, or Node 24 or newer] --> Install[npm ci]
+    Install --> Run[npm run dev and open the local URL]
+    Install --> Test[npm test and npm run check]
+    Test --> Build[npm run build]
+    Build --> Output[Serve the build directory or run npm run preview]
+```
