@@ -1,5 +1,7 @@
 # LinkedIn Profile Rater
 
+[Watch the 8 second promo](./promo/promo.mp4)
+
 Profile Workshop is a browser-only writing tool for LinkedIn profiles. Edit a fictional example or paste your headline, About and experience, then choose a target role. The score and up to three suggested edits update as you type. Save a draft as **Before** to compare it with your current text.
 
 The score looks at the profile copy, not the person. It uses simple English-language rules for clarity (35%), role fit (30%) and evidence of impact (35%). For a custom role with no terms, the other two checks get equal weight. The score is not an employment decision, a hiring prediction or a check that your claims are true. Only include details you can stand behind.
