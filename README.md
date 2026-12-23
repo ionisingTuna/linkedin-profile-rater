@@ -4,6 +4,12 @@ Profile Workshop is a browser-only writing tool for LinkedIn profiles. Edit a fi
 
 The score looks at the profile copy, not the person. It uses simple English-language rules for clarity (35%), role fit (30%) and evidence of impact (35%). For a custom role with no terms, the other two checks get equal weight. The score is not an employment decision, a hiring prediction or a check that your claims are true. Only include details you can stand behind.
 
+## Screenshots
+
+![Profile Workshop showing the built-in fictional draft beside its copy score and writing criteria](./profile-workshop.png)
+
+The built-in fictional example in the editor and live report.
+
 ## Run locally
 
 Use Node.js 22.12+ on the 22.x line, or Node.js 24+.
